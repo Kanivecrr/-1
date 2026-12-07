@@ -1,0 +1,64 @@
+/* ===== Спільні стилі для обох макетів ===== */
+* { box-sizing: border-box; }
+
+:root {
+  --page: #3a4965;
+  --green: #89c331;   --green-dark: #79b027;
+  --red:   #f04a56;   --red-dark:   #d93f4b;
+  --teal:  #20807c;   --teal-dark:  #1a6d69;
+  --text:  #484848;
+  --icon:  #8a8a8a;
+}
+
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--page);
+  font-family: 'Arimo', Arial, Helvetica, sans-serif;
+  color: var(--text);
+  padding: 24px 16px;
+}
+
+.table-wrap { max-width: 1140px; margin: 0 auto; overflow-x: auto; }
+
+table.pricing {
+  width: 1140px;
+  margin: 0 auto;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border-spacing: 0;
+  background: #f2f2f2;
+  text-transform: uppercase;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+}
+.pricing th, .pricing td { padding: 0; text-align: center; vertical-align: middle; font-weight: 400; }
+.pricing i.fa { color: var(--icon); font-size: 26px; vertical-align: middle; }
+
+/* кольорові теми тарифів */
+.t-standard { background: var(--green); }
+.t-ultimate { background: var(--red); }
+.t-premium  { background: var(--teal); }
+
+/* ===== Кнопки ===== */
+.btn {
+  display: inline-block;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  text-align: center;
+  border-radius: 4px;
+  border-bottom: 7px solid;
+  cursor: pointer;
+  transition: filter .2s ease, transform .15s ease, border-bottom-width .15s ease;
+}
+.btn:hover, .btn:focus { filter: brightness(1.12); transform: translateY(2px); border-bottom-width: 5px; outline: none; }
+.btn:active { transform: translateY(5px); border-bottom-width: 2px; }
+
+.btn-dark     { background: #484848;       border-color: #404040; }
+.btn-standard { background: var(--green);  border-color: var(--green-dark); }
+.btn-ultimate { background: var(--red);    border-color: var(--red-dark); }
+.btn-premium  { background: var(--teal);   border-color: var(--teal-dark); }
+
+.page-nav { text-align: center; margin: 18px 0 0; font-size: 14px; }
+.page-nav a { color: #cfd6e4; margin: 0 10px; }
+.page-nav a:hover { color: #fff; }

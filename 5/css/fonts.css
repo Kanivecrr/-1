@@ -1,0 +1,25 @@
+/* Arimo — шрифт з макета. Усі формати для сумісності з різними браузерами */
+@font-face {
+  font-family: 'Arimo';
+  font-weight: 400;
+  font-style: normal;
+  src: url('../fonts/arimo-regular.eot');
+  src: url('../fonts/arimo-regular.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/arimo-regular.woff2') format('woff2'),
+       url('../fonts/arimo-regular.woff') format('woff'),
+       url('../fonts/arimo-regular.ttf') format('truetype'),
+       url('../fonts/arimo-regular.svg#arimo-regular') format('svg');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Arimo';
+  font-weight: 700;
+  font-style: normal;
+  src: url('../fonts/arimo-bold.eot');
+  src: url('../fonts/arimo-bold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/arimo-bold.woff2') format('woff2'),
+       url('../fonts/arimo-bold.woff') format('woff'),
+       url('../fonts/arimo-bold.ttf') format('truetype'),
+       url('../fonts/arimo-bold.svg#arimo-bold') format('svg');
+  font-display: swap;
+}

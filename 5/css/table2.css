@@ -1,0 +1,32 @@
+/* ===== Макет 2: тарифи у рядках ===== */
+.p2 col.c0 { width: 198px; } .p2 col.cx { width: 157px; }
+
+.p2 .r-head { height: 110px; }
+.p2 .r-plan { height: 166px; }
+
+.p2 thead th.corner { background: #fafafa; color: var(--text); line-height: 1.25; }
+.p2 .corner small { display: block; font-size: 15px; font-weight: 700; }
+.p2 .corner strong { display: block; font-size: 20px; font-weight: 700; }
+
+.p2 thead th.feat { color: var(--text); font-size: 20px; font-weight: 700; padding-top: 4px; }
+.p2 thead th.feat i.fa { display: block; font-size: 26px; margin-bottom: 8px; }
+
+/* колонки через одну — темніші */
+.p2 .shade-a { background: #e3e3e3; }
+.p2 .shade-b { background: #f2f2f2; }
+
+.p2 thead tr { border-bottom: 1px solid #dcdcdc; }
+.p2 tbody tr { border-top: 1px solid #cacaca; }
+.p2 tbody tr:first-child { border-top: 0; }
+
+/* ліва комірка з тарифом */
+.p2 tbody th { color: #fff; }
+.p2 .plan-name { display: block; font-size: 25px; font-weight: 700; margin-bottom: 8px; }
+.p2 .plan-price { display: block; font-size: 38px; font-weight: 700; line-height: 1; margin-bottom: 14px; white-space: nowrap; }
+.p2 .plan-price sup { font-size: 17px; vertical-align: top; position: relative; top: -2px; }
+.p2 .plan-price small { font-size: 13px; margin-left: 4px; }
+.p2 .btn { width: 144px; height: 41px; line-height: 36px; font-size: 16px; border-bottom-width: 4px; background: #414141; border-color: #343434; }
+.p2 .btn:hover, .p2 .btn:focus { border-bottom-width: 3px; transform: translateY(1px); }
+.p2 .btn:active { border-bottom-width: 1px; transform: translateY(3px); }
+
+.p2 tbody td { font-size: 16px; line-height: 24px; color: #505050; }

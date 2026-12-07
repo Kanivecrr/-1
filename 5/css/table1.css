@@ -1,0 +1,41 @@
+/* ===== Макет 1: тарифи у колонках ===== */
+.p1 { height: 680px; }
+.p1 col.c0 { width: 309px; } .p1 col.c1 { width: 277px; } .p1 col.c2 { width: 277px; } .p1 col.c3 { width: 277px; }
+
+.p1 .r-head { height: 70px; }
+.p1 .r-price { height: 86px; }
+.p1 .r-feat { height: 69px; }
+.p1 .r-foot { height: 110px; }
+
+/* заголовок «Choose your pricing plan» */
+.p1 .intro { background: #fafafa; color: var(--text); line-height: 1.1; }
+.p1 .intro small { display: block; font-size: 19px; font-weight: 700; }
+.p1 .intro strong { display: block; font-size: 31px; font-weight: 700; }
+
+.p1 .plan { color: #fff; font-size: 25px; font-weight: 700; }
+.p1 .plan.t-ultimate { font-size: 33px; }
+
+/* ціна */
+.p1 .price { background: #fafafa; color: var(--text); white-space: nowrap; }
+.p1 .price .amount { font-size: 62px; font-weight: 700; vertical-align: middle; letter-spacing: -1px; }
+.p1 .price .part { display: inline-block; vertical-align: middle; text-align: left; line-height: 1; margin-left: 2px; }
+.p1 .price .part b { display: block; font-size: 24px; margin-bottom: 4px; }
+.p1 .price .part span { display: block; font-size: 19px; }
+
+/* рядки характеристик */
+.p1 .r-feat td, .p1 .r-feat th { font-size: 16px; }
+.p1 .r-feat:nth-of-type(odd)  td, .p1 .r-feat:nth-of-type(odd)  th { background: #f2f2f2; }
+.p1 .r-feat:nth-of-type(even) td, .p1 .r-feat:nth-of-type(even) th { background: #e3e3e3; }
+.p1 .r-feat td { box-shadow: inset 1px 0 0 rgba(0,0,0,.07); }
+.p1 .r-feat th i.fa { margin-right: 10px; }
+.p1 .r-feat th { font-size: 16px; }
+
+/* підвал з кнопками */
+.p1 .r-foot th { background: #dddddd; }
+.p1 .r-foot td { background: #eeeeee; box-shadow: inset 1px 0 0 rgba(0,0,0,.07); }
+.p1 .r-foot td.t-ult { background: #f4f4f4; }
+.p1 .btn { width: 192px; height: 49px; line-height: 42px; font-size: 16px; }
+
+/* ULTIMATE трохи «виступає» */
+.p1 .ult { position: relative; z-index: 1; }
+.p1 td.ult, .p1 th.ult { box-shadow: 0 0 8px rgba(0,0,0,.14); }
