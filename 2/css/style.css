@@ -1,0 +1,152 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Myriad Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+ul { list-style: none; }
+a  { text-decoration: none; }
+
+/* фиксированная ширина 1280px, по центру экрана */
+.page {
+  width: 1280px;
+  margin: 0 auto;
+}
+
+/* ---------- Header / logo ---------- */
+.header { height: 180px; padding-top: 52px; }
+.logo {
+  display: inline-block;
+  font-size: 74px;
+  line-height: 90px;
+  color: #000;
+}
+.logo span { color: #43c6fc; }
+
+/* ---------- Top menu ---------- */
+.top-menu {
+  height: 70px;
+  background: #35444f;
+  text-align: center;            /* меню по центру блока */
+  font-size: 0;                  /* убираем пробелы между inline-block */
+}
+.top-menu li {
+  display: inline-block;
+  vertical-align: top;
+  height: 70px;
+  border-left: 1px solid #5b6a75;
+}
+.top-menu li:first-child { border-left: 0; }
+.top-menu li.active + li { border-left: 1px solid #5b6a75; }
+.top-menu a {
+  display: block;
+  padding: 0 32px;
+  line-height: 70px;
+  font-size: 22px;
+  color: #fff;
+  transition: background .2s;
+}
+.top-menu li:hover a,
+.top-menu li.active a { background: #222f3a; }
+
+/* ---------- Main: side menu + content ---------- */
+.main {
+  margin-top: 50px;
+  font-size: 0;
+  white-space: nowrap;
+}
+
+.side-menu {
+  display: inline-block;
+  vertical-align: top;
+  width: 344px;
+  border: 1px solid #35444f;
+}
+.side-menu a {
+  display: block;
+  height: 79px;
+  padding-left: 43px;
+  line-height: 79px;
+  font-size: 22px;
+  color: #485863;
+}
+.side-menu .sub a { padding-left: 69px; color: #000; }
+.side-menu li:hover a,
+.side-menu li.active a { background: #dbdbdb; color: #000; }
+
+.content {
+  display: inline-block;
+  vertical-align: top;
+  width: 885px;
+  margin-left: 52px;
+  white-space: normal;
+}
+
+/* рамка с картинкой: центр по горизонтали и вертикали */
+.frame {
+  width: 885px;
+  height: 529px;
+  border: 1px solid #35444f;
+  overflow: hidden;
+  position: relative;
+}
+.frame-inner {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame img {
+  display: block;
+  transition: transform .4s ease;
+}
+.frame:hover img { transform: scale(1.1); }
+
+.text {
+  padding: 50px 22px 0 30px;
+  font-size: 16px;
+  line-height: 20px;
+  color: #111;
+}
+.text p { margin-bottom: 28px; }
+
+/* ---------- Footer ---------- */
+.footer {
+  height: 69px;
+  margin-top: 48px;
+  background: #b4b7ba;
+  font-size: 0;
+  white-space: nowrap;
+}
+.footer-menu {
+  display: inline-block;
+  vertical-align: top;
+  width: 880px;
+  padding-left: 33px;
+}
+.footer-menu li { display: inline-block; vertical-align: top; margin-right: 19px; }
+.footer-menu a {
+  display: block;
+  line-height: 69px;
+  font-size: 24px;
+  color: #111;
+}
+.footer-menu li:hover a,
+.footer-menu li.active a {
+  color: #3181a6;
+  text-decoration: underline;
+}
+.copyright {
+  display: inline-block;
+  vertical-align: top;
+  width: 400px;
+  margin-left: 0;
+  padding-right: 27px;
+  text-align: right;
+  line-height: 69px;
+  font-size: 20px;
+  color: #000;
+}
