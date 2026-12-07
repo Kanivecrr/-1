@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#48545d;background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:14px}
+.site-header{height:78px;background:#fff;position:relative;z-index:20;box-shadow:0 1px 5px #0002}
+.nav-wrap{height:100%;max-width:1180px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:20px;color:#68747d;text-decoration:none;font-weight:300;white-space:nowrap}
+.brand span{color:#20b1ca;font-weight:700}
+.navigation{display:flex;align-items:center;gap:42px}
+.navigation a{font-size:10px;letter-spacing:.5px;font-weight:700;color:#35434a;text-decoration:none;transition:color .2s}
+.navigation a:hover{color:#20b1ca}
+.menu-toggle{display:none;background:none;border:0;font-size:25px;color:#46535a}
+.hero{height:250px;position:relative;background-image:url('img/bg1.jpg');background-size:cover;background-position:center 40%;display:flex;align-items:center;justify-content:center}
+.hero-shade,.dark-overlay{position:absolute;inset:0;background:rgba(0,0,0,.58)}
+.hero-copy{position:relative;z-index:2;text-align:center;padding:20px}
+.hero h1{color:#fff;font-size:30px;line-height:1.35;margin:0;font-weight:800;letter-spacing:.2px}
+.content-section{position:relative;background:#fff;text-align:center}
+.section-inner{max-width:1050px;margin:0 auto;padding:64px 28px 76px;position:relative;z-index:2}
+h2{margin:0 0 6px;color:#20b1ca;font-size:34px;line-height:1.2;font-weight:700}
+h3{font-size:14px;font-weight:600;margin:0 0 26px;letter-spacing:.2px}
+.what p{font-size:13px;line-height:1.9;margin:0 auto;max-width:930px}
+.triangle{position:absolute;left:0;width:100%;height:38px;z-index:5;pointer-events:none}
+.triangle-down{bottom:-1px;background:#fff;clip-path:polygon(0 0,100% 0,50% 100%)}
+.hero .triangle-down{height:38px}
+.companies{min-height:360px;position:relative;background-image:url('img/bg2.jpg');background-size:cover;background-position:center 45%;color:#fff}
+.companies .section-inner{padding-top:62px;padding-bottom:86px}
+.section-on-dark{color:#fff}
+.section-on-dark h3{color:#fff}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;gap:40px 30px;margin:38px auto 0;max-width:940px}
+.logo{display:flex;justify-content:center;align-items:center;color:#ddd;font-size:24px;font-weight:700;white-space:nowrap;min-height:48px;text-shadow:0 1px 2px #000}
+.behance{font-size:26px;letter-spacing:-1px}
+.adobe{background:#fff;color:#242424;padding:5px 8px;width:max-content;margin:auto;font-size:24px}
+.adobe-mark{font-size:32px;color:#e32636;margin-right:6px}
+.envato{font-size:27px;font-style:italic}
+.deviant{font-size:20px}
+.flickr{font-size:34px;letter-spacing:-2px}
+.markco{font-size:32px;gap:8px}
+.markco small{font-size:12px;line-height:1.05;text-align:left;letter-spacing:0}
+.yahoo{font-family:Georgia,serif;font-size:25px}
+.meet .section-inner{padding-top:58px;padding-bottom:90px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:70px;margin:34px auto 0;max-width:850px}
+.person img{width:180px;height:180px;object-fit:cover;display:block;margin:0 auto 20px}
+.person p{font-size:12px;line-height:1.8;margin:0}
+.testimonials{position:relative;min-height:340px;background-image:url('img/bg3.jpg');background-size:cover;background-position:center 50%;color:#fff;text-align:center}
+.testimonials .section-inner{padding-top:65px;padding-bottom:90px}
+.testimonials blockquote{max-width:820px;margin:32px auto 14px;font-size:14px;line-height:1.8;font-style:italic;color:#eee}
+.author{font-weight:700;font-style:italic;margin:0 8% 0 0}
+.why .section-inner{padding-top:58px;padding-bottom:55px}
+.formula{font-size:20px;font-weight:700;line-height:1.6;margin:36px 0 0}
+footer{text-align:center;padding:18px 15px 35px;font-family:Georgia,serif;font-size:11px;line-height:1.8;color:#555}
+@media(max-width:760px){
+ .site-header{height:66px}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px 24px;box-shadow:0 5px 8px #0002;flex-direction:column;gap:20px;align-items:flex-start}.navigation.open{display:flex}
+ .hero{height:260px}.hero h1{font-size:clamp(22px,5vw,30px)}
+ .section-inner{padding-left:20px;padding-right:20px}
+ .logos{grid-template-columns:repeat(2,1fr);gap:24px 12px}.logo{font-size:21px}
+ .team{gap:28px}.person img{width:140px;height:140px}
+}
+@media(max-width:520px){
+ h2{font-size:29px}.hero{height:245px}.hero h1{font-size:22px}
+ .team{grid-template-columns:1fr;gap:36px}.person img{width:170px;height:170px}
+ .companies{min-height:470px}.logos{margin-top:28px}
+ .testimonials blockquote{font-size:13px}
+ .formula{font-size:16px}
+}
