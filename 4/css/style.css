@@ -1,0 +1,242 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: Verdana, Geneva, "DejaVu Sans", sans-serif;
+  font-size: 14px;
+  color: #2d2725;
+  /* фон на весь экран с сохранением пропорций */
+  background: #2a1e17 url(../img/bg.jpg) no-repeat center center fixed;
+  background-size: cover;
+}
+
+a { text-decoration: none; color: #3cb878; transition: color .2s; }
+ul { list-style: none; }
+
+/* ---------- Header ---------- */
+.header {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 55px;
+  background: rgba(0, 0, 0, .41);   /* полупрозрачная полоса */
+  z-index: 2;
+}
+
+.logo {
+  position: absolute;
+  left: 81px;
+  top: 0;
+  line-height: 55px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+.logo:hover { color: #3cb878; }
+
+.header-right {
+  position: absolute;
+  right: 75px;
+  top: 0;
+  height: 55px;
+  white-space: nowrap;
+}
+.icons { display: inline-block; vertical-align: top; }
+.icons li { display: inline-block; vertical-align: top; margin-right: 28px; }
+.icons li:last-child { margin-right: 0; }
+
+/* иконки из одного спрайта: верхний ряд — обычные, нижний — при наведении */
+.icon {
+  display: block;
+  margin-top: 16px;
+  background: url(../img/sprite.png) no-repeat;
+}
+.icon-calc    { width: 19px; height: 19px; background-position: 0 0;     margin-top: 17px; }
+.icon-docs    { width: 28px; height: 20px; background-position: -29px 0; }
+.icon-compass { width: 20px; height: 20px; background-position: -67px 0; }
+.icon-calc:hover    { background-position: 0 -24px; }
+.icon-docs:hover    { background-position: -29px -24px; }
+.icon-compass:hover { background-position: -67px -24px; }
+
+.welcome {
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 25px;
+  padding-left: 25px;
+  border-left: 1px solid rgba(255, 255, 255, .2);
+  height: 19px;
+  margin-top: 17px;
+  line-height: 19px;
+  color: #fff;
+}
+.welcome a:hover, .login-link:hover, .agree a:hover { text-decoration: underline; }
+
+/* ---------- Modal: по центру (по вертикали — за вычетом хедера) ---------- */
+.main {
+  min-height: 100%;
+  padding: 55px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  position: relative;
+  width: 444px;
+  height: 584px;
+  padding: 29px 60px 0 62px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.modal-mark {
+  position: absolute;
+  left: 0; top: 29px;
+  width: 18px; height: 18px;
+  background: #3cb878;
+}
+
+.modal-head { height: 33px; padding-left: 0; position: relative; }
+.modal-head h1 {
+  position: absolute;
+  left: -1px; top: -3px;
+  font-size: 20px;
+  font-weight: normal;
+  line-height: 20px;
+  color: #333;
+}
+.login-link {
+  position: absolute;
+  right: 0; top: 1px;
+  font-size: 14px;
+  line-height: 14px;
+}
+
+/* ---------- Social buttons (вручную) ---------- */
+.social { height: 46px; }
+.btn-social {
+  position: relative;
+  float: left;
+  width: 157px;
+  height: 46px;
+  margin-top: 0;
+  line-height: 46px;
+  text-align: center;
+  font-size: 16px;
+  color: #fff;
+  border-radius: 2px;
+  transition: background-color .2s;
+}
+.btn-social:hover { color: #fff; }
+.btn-fb { background: #305db8; margin-right: 8px; }
+.btn-gg { background: #df4a32; }
+.btn-fb:hover { background: #264b96; }
+.btn-gg:hover { background: #c3412c; }
+
+.soc-icon {
+  position: absolute;
+  left: 0; top: 0;
+  width: 47px;
+  height: 46px;
+  text-align: center;
+  font-weight: bold;
+  border-right: 1px solid rgba(0, 0, 0, .15);
+}
+.btn-fb .soc-icon { font-size: 26px; font-family: Arial, Helvetica, sans-serif; }
+.btn-gg .soc-icon { font-size: 15px; font-family: Arial, Helvetica, sans-serif; }
+.soc-text { display: block; padding-left: 47px; }
+
+/* ---------- or ---------- */
+.or {
+  position: relative;
+  height: 14px;
+  margin: 30px 0 15px;
+  text-align: center;
+  line-height: 14px;
+  font-size: 14px;
+  color: #777;
+}
+.or::before, .or::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  width: 135px;
+  height: 1px;
+  background: #eaeaea;
+}
+.or::before { left: 0; }
+.or::after  { right: 0; }
+
+/* ---------- Fields ---------- */
+.field {
+  display: block;
+  width: 322px;
+  height: 46px;
+  margin-bottom: 9px;
+  padding: 0 18px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 2px;
+  outline: none;
+  transition: box-shadow .25s, border-color .25s;
+}
+.field::placeholder { color: #b5b5b5; }
+.field:focus {
+  border-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+}
+.field.first { margin-bottom: 17px; }
+
+/* ---------- Checkbox ---------- */
+.agree {
+  position: relative;
+  display: block;
+  height: 20px;
+  margin: 19px 0 25px;
+  line-height: 20px;
+  cursor: pointer;
+}
+.agree input { position: absolute; opacity: 0; width: 0; height: 0; }
+.box {
+  float: left;
+  position: relative;
+  width: 20px; height: 20px;
+  border: 1px solid #eaeaea;
+  border-radius: 2px;
+  background: #fff;
+  transition: border-color .2s;
+}
+.box::after {
+  content: "";
+  position: absolute;
+  left: 5px; top: 3px;
+  width: 8px; height: 4px;
+  border-left: 2px solid #3cb878;
+  border-bottom: 2px solid #3cb878;
+  transform: rotate(-45deg);
+  opacity: 0;
+  transition: opacity .2s;
+}
+.agree input:checked + .box::after { opacity: 1; }
+.agree:hover .box { border-color: #3cb878; }
+.agree input:focus + .box { border-color: #3cb878; }
+.agree-text { float: left; margin-left: 10px; }
+
+/* ---------- Create ---------- */
+.btn-create {
+  display: block;
+  width: 322px;
+  height: 46px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #fff;
+  background: #3cb878;
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+.btn-create:hover { background: #329a65; }
