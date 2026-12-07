@@ -1,0 +1,141 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { background: #000; }
+
+body {
+  min-width: 1366px;
+  height: 768px;
+  font-family: Verdana, Geneva, "DejaVu Sans", sans-serif;
+  color: #fff;
+  background: url(../img/bg.jpg) no-repeat center top;
+  position: relative;
+}
+/* затемнение фона, как на макете */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, .73);
+}
+
+a { text-decoration: none; color: inherit; }
+
+.clearfix::after { content: ""; display: table; clear: both; }
+
+/* контент фиксированной ширины, по центру страницы */
+.page {
+  position: relative;
+  width: 1064px;
+  height: 768px;
+  margin: 0 auto;
+  left: 4px;               /* контент на макете смещён на 4px от центра */
+}
+
+/* ---------- Header ---------- */
+.header { padding-top: 49px; height: 139px; overflow: hidden; }
+
+.logo { float: left; display: block; height: 44px; }
+.logo-icon {
+  float: left;
+  width: 46px; height: 44px;
+  background: url(../img/logo-icon.png) no-repeat;
+}
+.logo-text { float: left; margin-left: 15px; }
+.logo-text b {
+  display: block;
+  font-size: 28px;
+  line-height: 24px;
+  letter-spacing: 1px;
+}
+.logo-text i {
+  display: block;
+  margin-top: 6px;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 14px;
+  letter-spacing: 1px;
+}
+.logo-icon, .logo-text { transition: color .2s; }
+.logo:hover .logo-text { color: #f26522; }
+.logo:hover .logo-icon { background-image: url(../img/logo-icon-hover.png); }
+
+.contacts { float: right; margin-top: 4px; text-align: right; font-size: 18px; line-height: 21px; }
+.contacts a { display: block; }
+.contacts a:last-child { font-size: 17px; }
+
+/* ---------- Cards ---------- */
+.cards { width: 1064px; }
+
+.card {
+  float: left;
+  display: block;
+  width: 311px;
+  height: 298px;
+  margin-right: 65px;
+}
+.card:nth-child(3n) { margin-right: 0; }
+
+.thumb {
+  position: relative;
+  display: block;
+  width: 311px;
+  height: 204px;
+  padding: 2px;
+  overflow: hidden;
+  /* градиентная рамка */
+  background: linear-gradient(135deg, #ffffff 0%, #9a9a9a 100%);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, .75);
+}
+.thumb img { display: block; width: 307px; height: 200px; }
+
+.title {
+  display: block;
+  margin-top: 18px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 20px;
+  transition: color .2s;
+}
+.card:hover .title { color: #f26522; }
+
+/* оранжевый блок: выезжает снизу */
+.info {
+  position: absolute;
+  left: 0;
+  bottom: -70px;
+  width: 311px;
+  height: 63px;
+  padding: 14px 21px 0;
+  background: #f26522;
+  transition: bottom .35s ease;
+}
+.card:hover .info { bottom: 0; }
+.info small { display: block; font-size: 11px; line-height: 12px; }
+.info em { display: block; font-style: normal; font-size: 22px; line-height: 24px; }
+.details {
+  position: absolute;
+  right: 22px;
+  top: 30px;
+  padding-right: 18px;
+  font-size: 14px;
+  line-height: 18px;
+}
+.details::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 4px;
+  width: 7px; height: 10px;
+  background: url(../img/arrow.png) no-repeat;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  position: absolute;
+  left: 0; right: 0;
+  top: 733px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 18px;
+}
