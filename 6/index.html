@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Architect — interior design and architecture magazine">
+  <title>Architect — Design & Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">A</span> Architect</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#latest">Architecture Design</a></li>
+        <li><a href="#popular">Strange Buildings</a></li><li><a href="#rated">Magazine</a></li>
+        <li><a href="#hot">Blog</a></li><li><a href="#footer">News</a></li>
+      </ul>
+      <a class="search" href="#hot" aria-label="Search">⌕</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero parallax-bg">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">Ideas, spaces & inspiration</p>
+        <h1>The latest news on design &amp; architecture</h1>
+        <p class="hero-copy">Discover inspiring places and extraordinary architecture from around the world.</p>
+        <div class="hero-actions"><a class="btn btn-green" href="#latest">Subscribe Now</a><a class="btn btn-blue" href="#popular">Best Articles</a></div>
+      </div>
+    </section>
+
+    <section class="latest-section" id="latest">
+      <div class="container">
+        <div class="section-heading"><h2>Most popular posts</h2><span></span></div>
+        <div class="popular-flex" id="popular">
+          <div class="popular-column">
+            <article class="post-card"><img src="img/post-house.jpg" alt="Contemporary house surrounded by greenery"><h3>Vanglo House By LWPAC in Canada</h3></article>
+            <article class="post-card"><img src="img/post-interior.jpg" alt="Bright minimalist home interior"><h3>Royal Blossom Hotel &amp; Spa in USA</h3></article>
+          </div>
+          <div class="popular-column popular-column-middle">
+            <article class="post-card tall"><img src="img/post-tower.jpg" alt="Modern skyscrapers in the city"><h3>Sunrise Expanse Hotel in USA</h3></article>
+            <article class="post-card"><img src="img/post-hotel.jpg" alt="Modern hotel interior"><h3>Sunset Shack Hotel in Spain</h3></article>
+          </div>
+          <div class="popular-column">
+            <article class="post-card"><img src="img/post-glass.jpg" alt="Illuminated glass architecture at night"><h3>Stargaze Resort &amp; Spa in USA</h3></article>
+            <article class="post-card tall"><img src="img/post-street.jpg" alt="Architecture viewed between city buildings"><h3>Glorious Expanse Hotel in France</h3></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="clients parallax-bg" id="clients">
+      <div class="clients-overlay"></div>
+      <div class="container clients-content"><div class="section-heading light"><h2>Our most popular clients</h2><span></span></div>
+        <div class="client-logos"><span class="logo-serif">NATIONAL POST</span><span class="logo-script">Dryme</span><span class="logo-serif">HOUSE &amp; HOME</span><span class="logo-script">Journey</span></div>
+      </div>
+    </section>
+
+    <section class="rated-section" id="rated">
+      <div class="section-heading"><h2>Top rated</h2><span></span></div>
+      <div class="rated-strip">
+        <img src="img/top-rated-strip.jpg" alt="A collection of striking architecture and resort destinations">
+      </div>
+      <div class="rated-caption container"><span>Design inspiration from around the world</span><span>Explore our editor's selection</span></div>
+    </section>
+
+    <section class="hot-section" id="hot">
+      <div class="container">
+        <div class="section-heading"><h2>Hot news</h2><span></span></div>
+        <div class="hot-grid">
+          <article class="news-card feature"><img src="img/hot-resort.jpg" alt="Tropical resort at dusk"><div class="news-copy"><h3>Prophecy Hotel &amp; Spa in Emirate</h3><p>Amazing design ideas for Outdoors. A getaway surrounded by beautiful scenery, thoughtful details and inspiring architecture. Discover a place where comfort meets creativity.</p></div></article>
+          <article class="news-card compact"><img src="img/hot-hotel.jpg" alt="Warmly lit hotel facade"><div class="news-copy"><h3>Nebula Hotel in Spain</h3></div></article>
+          <article class="news-card horizontal"><img src="img/hot-pool.jpg" alt="Resort pool surrounded by greenery"><div class="news-copy"><h3>Western Pyramid Resort in Egypt</h3><p>Amazing design ideas for Outdoors. A spacious resort with beautiful pools, natural materials and a calm atmosphere for a memorable stay.</p></div></article>
+          <article class="news-card horizontal"><img src="img/hot-maldives.jpg" alt="Swimming pool at a tropical resort"><div class="news-copy"><h3>Grand Meadows Resort in Maldives</h3><p>Amazing design ideas for Outdoors. Enjoy a peaceful escape with elegant architecture, open spaces and views of tropical nature.</p></div></article>
+          <article class="news-card horizontal"><img src="img/hot-tennerife.jpg" alt="Hotel swimming pool and gardens"><div class="news-copy"><h3>Wanderlust Resort in Tenerife</h3><p>Amazing design ideas for Outdoors. Contemporary hospitality design meets lush gardens and relaxing outdoor spaces.</p></div></article>
+          <article class="news-card horizontal"><img src="img/hot-interior.jpg" alt="Elegant hotel lounge interior"><div class="news-copy"><h3>Twin Sanctuary Hotel in Great Britain</h3><p>Amazing design ideas for interiors. A welcoming space combining classic details, natural light and timeless furniture.</p></div></article>
+          <article class="news-card small horizontal"><img src="img/hot-room.jpg" alt="Minimal hotel room"><div class="news-copy"><h3>Prism Hotel in Ireland</h3></div></article>
+          <article class="news-card wide horizontal"><img src="img/hot-library.jpg" alt="Colorful architectural library interior"><div class="news-copy"><h3>King's Shroud Resort in Spain</h3><p>Amazing design ideas for Outdoors. An inspiring destination with a distinctive character, beautiful details and spaces designed to be explored.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer"><div class="container footer-grid"><p>All Rights Reserved © 2014 architect.com - Interior Design &amp; Architecture Magazine</p><a class="footer-brand" href="#home"><span>▮</span> LIOIT</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
